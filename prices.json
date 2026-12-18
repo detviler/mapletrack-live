@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:15:18.790583+00:00",
+  "updatedAt": "2026-12-18T16:25:29.867434+00:00",
   "items": [
     {
       "id": "bb-mk-13-black",
@@ -10,7 +10,7 @@
       "targetPrice": 320.0,
       "inStock": false,
       "status": "ok",
-      "lastChecked": "2026-12-18T10:15:18.790583+00:00",
+      "lastChecked": "2026-12-18T16:25:29.867434+00:00",
       "history": [
         {
           "date": "2026-11-21T00:49:03.816314+00:00",
@@ -43,7 +43,7 @@
       "targetPrice": 350.0,
       "inStock": false,
       "status": "ok",
-      "lastChecked": "2026-12-18T10:15:18.790583+00:00",
+      "lastChecked": "2026-12-18T16:25:29.867434+00:00",
       "history": [
         {
           "date": "2026-11-21T00:49:03.816314+00:00",
@@ -96,7 +96,7 @@
       "targetPrice": 110.0,
       "inStock": false,
       "status": "error: 403 Client Error: Forbidden for url: https://fragrancebuy.ca/products/prada-lhomme-man.json",
-      "lastChecked": "2026-12-18T10:15:18.790583+00:00",
+      "lastChecked": "2026-12-18T16:25:29.867434+00:00",
       "history": []
     },
     {
@@ -104,11 +104,11 @@
       "name": "Uniqlo Warm Lined Pants (Dark Green, XS)",
       "retailer": "uniqlo_ca",
       "url": "https://www.uniqlo.com/ca/en/products/E487261-000/00",
-      "currentPrice": 69.9,
+      "currentPrice": 59.9,
       "targetPrice": 59.9,
       "inStock": true,
       "status": "ok",
-      "lastChecked": "2026-12-18T10:15:18.790583+00:00",
+      "lastChecked": "2026-12-18T16:25:29.867434+00:00",
       "history": [
         {
           "date": "2026-11-21T03:32:57.016386+00:00",
@@ -121,6 +121,10 @@
         {
           "date": "2026-12-04T17:39:44.477573+00:00",
           "price": 69.9
+        },
+        {
+          "date": "2026-12-18T16:25:29.867434+00:00",
+          "price": 59.9
         }
       ]
     }
