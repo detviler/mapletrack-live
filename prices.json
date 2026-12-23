@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:45:19.575424+00:00",
+  "updatedAt": "2026-12-23T18:33:55.453322+00:00",
   "items": [
     {
       "id": "bb-mk-13-black",
@@ -10,7 +10,7 @@
       "targetPrice": 320.0,
       "inStock": false,
       "status": "ok",
-      "lastChecked": "2026-12-23T11:45:19.575424+00:00",
+      "lastChecked": "2026-12-23T18:33:55.453322+00:00",
       "history": [
         {
           "date": "2026-11-21T00:49:03.816314+00:00",
@@ -59,7 +59,7 @@
       "targetPrice": 350.0,
       "inStock": false,
       "status": "ok",
-      "lastChecked": "2026-12-23T11:45:19.575424+00:00",
+      "lastChecked": "2026-12-23T18:33:55.453322+00:00",
       "history": [
         {
           "date": "2026-11-21T00:49:03.816314+00:00",
@@ -112,7 +112,7 @@
       "targetPrice": 110.0,
       "inStock": false,
       "status": "error: 403 Client Error: Forbidden for url: https://fragrancebuy.ca/products/prada-lhomme-man.json",
-      "lastChecked": "2026-12-23T11:45:19.575424+00:00",
+      "lastChecked": "2026-12-23T18:33:55.453322+00:00",
       "history": []
     },
     {
@@ -124,7 +124,7 @@
       "targetPrice": 59.9,
       "inStock": true,
       "status": "ok",
-      "lastChecked": "2026-12-23T11:45:19.575424+00:00",
+      "lastChecked": "2026-12-23T18:33:55.453322+00:00",
       "history": [
         {
           "date": "2026-11-21T03:32:57.016386+00:00",
